@@ -18,6 +18,13 @@ def goBottomRight(square):
     x, y = square
     return (x+1, y+1)
 
+# merges three colour subtractively
+def subtractiveMix(c1, c2=(0,0,0), c3=(0,0,0)):
+    c1_x, c1_y, c1_z = c1
+    c2_x, c2_y, c2_z = c2
+    c3_x, c3_y, c3_z = c3
+    return (255*(int(c1_x/128)^int(c2_x/128)^int(c3_x/128)), 255*(int(c1_y/128)^int(c2_y/128)^int(c3_y/128)), 255*(int(c1_z/128)^int(c2_z/128)^int(c3_z/128)))
+
 #draws the basic layout which is common to every qr code
 def drawBaseFrame(base_frame_text, qr, color):
     c = "C" in color.upper()
@@ -90,7 +97,7 @@ def nextSquare(initial_square):
             else:
                 final_square = goUpRight(initial_square)
     x_final, y_final = final_square
-    #print("called next square for", initial_square, ":- ", final_square, base_frame_text[x_final][y_final*2])
+    # print("called next square for", initial_square, ":- ", final_square, base_frame_text[x_final][y_final*2])
     if (base_frame_text[x_final][2*y_final]!='-'):
         return nextSquare(final_square)
     else: 
@@ -116,9 +123,19 @@ def dataFeedToQr(data, qr, bottomright, color):
                 qr.putpixel(squareToBeColoured,(255*(m^y), 255*(c^y), 255*(c^m)))
 
         squareToBeColoured = nextSquare(squareToBeColoured)
-        #print(squareToBeColoured)
+        # print(squareToBeColoured)
 
 
+def mergerOfThreeQR(qr_c, qr_m, qr_y, base_frame_text, qr):
+    for i in range(33):
+        for j in range(0, 65, 2):
+            if ((base_frame_text[i][j] == '-')|(base_frame_text[i][j] == '$')):
+                c = qr_c.getpixel((int(j/2), i))
+                m = qr_m.getpixel((int(j/2), i))
+                y = qr_y.getpixel((int(j/2), i))
+                result = subtractiveMix(c, m, y)
+                qr.putpixel((int(j/2), i), result)
+                print((int(j/2), i), c, m, y, result)   
 
 def makeQR(encode_text, base_frame_text, color_of_qr="CMY"):
     qr = Image.new("RGB", (33, 33), "white")
@@ -129,15 +146,26 @@ def makeQR(encode_text, base_frame_text, color_of_qr="CMY"):
     return qr
 
 
+def makeMergedQR(qr_c, qr_m, qr_y, base_frame_text):
+    qr = Image.new("RGB", (33, 33), "white")
+    draw = ImageDraw.Draw(qr)
+    drawBaseFrame(base_frame_text, qr, "CMY")
+    mergerOfThreeQR(qr_c, qr_m, qr_y, base_frame_text, qr)
+    return qr
+
 
 
 encode_text = "www.github.com/khannasujaan"
-qr_cya = makeQR(encode_text[0:9], base_frame_text, "C")
-qr_mag = makeQR(encode_text[9:18], base_frame_text, "M")
-qr_yel = makeQR(encode_text[18:27], base_frame_text, "Y")
-#qr_cya.save("qr_cya.png")
-#qr_mag.save("qr_mag.png")
-#qr_yel.save("qr_yel.png")
+qr_cya = makeQR(encode_text[0:int(len(encode_text)/3)], base_frame_text, "C")
+qr_mag = makeQR(encode_text[int(len(encode_text)/3):int(len(encode_text)/3*2)], base_frame_text, "M")
+qr_yel = makeQR(encode_text[int(len(encode_text)/3*2):], base_frame_text, "Y")
+# qr_cya.save("qr_cya.png")
+
+# qr_mag.save("qr_mag.png")
+# qr_yel.save("qr_yel.png")
 qr_cya.show()
 qr_mag.show()
 qr_yel.show()
+qr_mixed = makeMergedQR(qr_cya, qr_mag, qr_yel, base_frame_text)
+qr_mixed.show()
+# qr_mixed.save("qr_final.png")

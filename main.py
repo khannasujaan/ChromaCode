@@ -60,6 +60,14 @@ def stringToBytes(data):
     for i in data:
         data_bytes += (intToBytes(ord(i)))
     data_bytes += "0000"                                #padding to make it 8 bits
+    byte_padding_codewords = 28 - (len(data)+2)
+    if byte_padding_codewords < 0:
+        raise ValueError("2-M QR can't store this much information")
+    for i in range(byte_padding_codewords):
+        if (i%2==0):
+            data_bytes += "11101100"
+        else:
+            data_bytes += "00010001"
     return data_bytes                                   #data in bytes from the start
     
 #feeding in data in the qr code in zigzag manner

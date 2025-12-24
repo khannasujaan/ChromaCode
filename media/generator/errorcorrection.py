@@ -43,7 +43,7 @@ class GaloisField:
         b = []
         for n in a:
             if n == 0:
-                b.append(0)
+                b.append(-1)
             else:
                 b.append(self.log(n))
         return b
@@ -68,12 +68,16 @@ class ArrayTransform:
             else:
                 mp[i] = self.g.log((self.g.antiLog(gp[i])^self.g.antiLog(mp[i])))
 
+    # pops all the '-1' elements in the start after an XOR opperation
+    def arrayClear(self, mp):
+        while (mp[0] == -1):
+            mp.pop(0)
 
         
 def longDivision(mp, orignal_gp):
     T = ArrayTransform()
     g = GaloisField()
-    while (len(mp)!=(len(orignal_gp)-1)):
+    while (len(mp) > (len(orignal_gp)-1)):
         gp = orignal_gp.copy()
         # print(mp, gp)
         gp = T.arrayAdd(gp, (mp[0]<gp[0])*256+mp[0]-gp[0])
@@ -81,8 +85,12 @@ def longDivision(mp, orignal_gp):
         T.arrayXOR(mp, gp)
         # print(mp)
         mp.pop(0)
+        T.arrayClear(mp)
         # print(g.antiLogArray(mp))
-        # print("----------------")
+        # print("----------------", len(mp), len(orignal_gp)-1, "--------------")
+    while (len(mp) != 16):
+        mp.insert(0, -1)
+    
     return g.antiLogArray(mp)
 
 

@@ -1,0 +1,461 @@
+
+Test 1 : 1 passed : l
+Test 2 : 1 passed : q
+Test 3 : 1 passed : l
+Test 4 : 1 passed : f
+Test 5 : 1 passed : c
+Test 6 : 1 passed : t
+Test 7 : 1 passed : v
+Test 8 : 1 passed : e
+Test 9 : 1 passed : j
+Test 10 : 1 passed : v
+Test 1 : 2 passed : wo
+Test 2 : 2 passed : oo
+Test 3 : 2 failed
+string=vy
+qrscan=vi
+Test 4 : 2 failed
+string=fq
+qrscan=fa
+Test 5 : 2 passed : nh
+Test 6 : 2 passed : hn
+Test 7 : 2 passed : dg
+Test 8 : 2 passed : db
+Test 9 : 2 passed : md
+Test 10 : 2 passed : ff
+Test 1 : 3 passed : pab
+Test 2 : 3 passed : wbc
+Test 3 : 3 failed
+string=frq
+qrscan=fbq
+Test 4 : 3 failed
+string=cdp
+qrscan=None
+Test 5 : 3 passed : mgs
+Test 6 : 3 passed : ppg
+Test 7 : 3 failed
+string=rgp
+qrscan=None
+Test 8 : 3 passed : kzy
+Test 9 : 3 passed : mgt
+Test 10 : 3 passed : ejf
+Test 1 : 4 passed : ucga
+Test 2 : 4 passed : cyai
+Test 3 : 4 passed : amcx
+Test 4 : 4 passed : nbog
+Test 5 : 4 passed : yaef
+Test 6 : 4 passed : uzpk
+Test 7 : 4 passed : xown
+Test 8 : 4 passed : oywb
+Test 9 : 4 passed : ilmc
+Test 10 : 4 failed
+string=vxxf
+qrscan=vhxf
+Test 1 : 5 passed : fhjhn
+Test 2 : 5 passed : qxype
+Test 3 : 5 failed
+string=bsgfp
+qrscan=None
+Test 4 : 5 passed : lsjyk
+Test 5 : 5 passed : uxhts
+Test 6 : 5 passed : qddiy
+Test 7 : 5 passed : gpeew
+Test 8 : 5 passed : tzpwi
+Test 9 : 5 passed : deymc
+Test 10 : 5 passed : pvmfm
+Test 1 : 6 passed : vamugw
+Test 2 : 6 failed
+string=gxeugs
+qrscan=wxeugs
+Test 3 : 6 failed
+string=izoenb
+qrscan=yzoenb
+Test 4 : 6 failed
+string=evqicw
+qrscan=uvqicw
+Test 5 : 6 passed : qrucez
+Test 6 : 6 failed
+string=edgnpn
+qrscan=udgnpn
+Test 7 : 6 passed : tuusxq
+Test 8 : 6 passed : yfkxcn
+Test 9 : 6 passed : ppfbff
+Test 10 : 6 failed
+string=tqqzcn
+qrscan=None
+Test 1 : 7 passed : enrqeam
+Test 2 : 7 passed : nmyyqdt
+Test 3 : 7 passed : xnngscb
+Test 4 : 7 passed : kvqmzye
+Test 5 : 7 passed : ssvgfaa
+Test 6 : 7 passed : tzohgfw
+Test 7 : 7 passed : kooletw
+Test 8 : 7 passed : icovzff
+Test 9 : 7 passed : uxldhpv
+Test 10 : 7 failed
+string=rmvqgxp
+qrscan=None
+Test 1 : 8 passed : akkforwh
+Test 2 : 8 passed : slqlhuzd
+Test 3 : 8 passed : iixyaizr
+Test 4 : 8 passed : imuoceba
+Test 5 : 8 passed : wtgjqmwy
+Test 6 : 8 passed : xguwpzna
+Test 7 : 8 passed : rkiknwuy
+Test 8 : 8 passed : qaxzrmez
+Test 9 : 8 passed : yodfrnlm
+Test 10 : 8 passed : brnokcac
+Test 1 : 9 failed
+string=jyttpcbfp
+qrscan=None
+Test 2 : 9 passed : fcniwpgzc
+Test 3 : 9 passed : oeoybalwv
+Test 4 : 9 passed : neqssrrqw
+Test 5 : 9 passed : gniwpelyt
+Test 6 : 9 passed : knxayhvet
+Test 7 : 9 passed : ibqwjmdzs
+Test 8 : 9 passed : rjdytjdpf
+Test 9 : 9 passed : ltgmwowbt
+Test 10 : 9 passed : zeyijtgdj
+Test 1 : 10 passed : hwxyckslgn
+Test 2 : 10 passed : ptxbtafrlb
+Test 3 : 10 failed
+string=qycxsztntm
+qrscan=qycxszt~tm
+Test 4 : 10 passed : wypwihuuki
+Test 5 : 10 passed : usvdwzzgny
+Test 6 : 10 passed : ugotfggnng
+Test 7 : 10 failed
+string=qeeikghign
+qrscan=None
+Test 8 : 10 failed
+string=vyelswavex
+qrscan=vielswavex
+Test 9 : 10 failed
+string=lkbdjjjbha
+qrscan=lkrdjjjbha
+Test 10 : 10 passed : bgnpbqwlrt
+Test 1 : 11 passed : xbswzrbswjy
+Test 2 : 11 passed : itytlvnteor
+Test 3 : 11 passed : zagrdghaiyw
+Test 4 : 11 failed
+string=bafmhkzoevs
+qrscan=bafmhkjoevs
+Test 5 : 11 passed : ymjitvmhbku
+Test 6 : 11 passed : hhzhnmqhfew
+Test 7 : 11 passed : sltgxfttqpb
+Test 8 : 11 passed : htaaxglizzk
+Test 9 : 11 passed : dwylffyyngh
+Test 10 : 11 passed : nfrktldozks
+Test 1 : 12 passed : dmrbxbmjvffb
+Test 2 : 12 failed
+string=vupdphfcvyrn
+qrscan=vepd`hfcvyrn
+Test 3 : 12 passed : xdrdohgaqmkw
+Test 4 : 12 passed : uddyyddvudqi
+Test 5 : 12 passed : nabosqhypmrn
+Test 6 : 12 passed : xjqlouyjfoyw
+Test 7 : 12 failed
+string=cfaafaszmvjo
+qrscan=cfaavaszmvjo
+Test 8 : 12 passed : poyqgzkxsolc
+Test 9 : 12 passed : uwrvydefcdxz
+Test 10 : 12 failed
+string=lwuqkwwljejj
+qrscan=lwuq{wwlzejj
+Test 1 : 13 passed : tbpagjguivtgb
+Test 2 : 13 passed : ihgvdzxmqcbwr
+Test 3 : 13 passed : ikbxkacconepz
+Test 4 : 13 failed
+string=nlhrwaecmuyjr
+qrscan=nlhrgaesmuyjr
+Test 5 : 13 failed
+string=ploofktuhxlbp
+qrscan=None
+Test 6 : 13 passed : arknsrahsdvjm
+Test 7 : 13 passed : wthydguovxgvb
+Test 8 : 13 failed
+string=inhixeulomphk
+qrscan=None
+Test 9 : 13 failed
+string=jarzibxkyoxsp
+qrscan=None
+Test 10 : 13 passed : rsngwvcsczhfo
+Test 1 : 14 passed : iikceufqqfsqlm
+Test 2 : 14 passed : iovujgnamnguqb
+Test 3 : 14 passed : nsbzaeztychyjn
+Test 4 : 14 passed : jerwjkybnzrytw
+Test 5 : 14 failed
+string=ljdczhzziuudnv
+qrscan=ljdczhzziuud~v
+Test 6 : 14 passed : rhxusyjtymzdco
+Test 7 : 14 failed
+string=zvrgfrfeoibpui
+qrscan=zvrgfrfeoirpui
+Test 8 : 14 failed
+string=cqalbhdmtbbkdq
+qrscan=None
+Test 9 : 14 failed
+string=hncredlmkiqqwp
+qrscan=None
+Test 10 : 14 failed
+string=mrdecupualmvoj
+qrscan=mrdecupual}voj
+Test 1 : 15 passed : awrlzfhceokponl
+Test 2 : 15 passed : pmqygymmpwjqdef
+Test 3 : 15 failed
+string=wqwcqvhhgzuhjwg
+qrscan=wqwcqvhhgjuhjwg
+Test 4 : 15 passed : qzvbyigclxhnkqb
+Test 5 : 15 passed : bkeieiophauzuyo
+Test 6 : 15 passed : bksaxhfzdxgeria
+Test 7 : 15 failed
+string=qdalsyhipdpefrn
+qrscan=qdalsyhi`dpefrn
+Test 8 : 15 failed
+string=lndvcmahqyojafi
+qrscan=lndvcmahqyojqfi
+Test 9 : 15 passed : xvqfbkoffotyedc
+Test 10 : 15 failed
+string=qrjugfwlxarmytx
+qrscan=qrjugfwlxar}ytx
+Test 1 : 16 passed : lakyqvtwiijjdaaq
+Test 2 : 16 passed : rsfaecokmdhnfnfh
+Test 3 : 16 failed
+string=ttcdoovgfdrmoinc
+qrscan=ttctoovgfdrmoinc
+Test 4 : 16 failed
+string=ogmuttozfcxwlaws
+qrscan=ogmuttozfcxwlawc
+Test 5 : 16 passed : fmfkvgatpiyuhbpz
+Test 6 : 16 failed
+string=xckpswgjuxunihcn
+qrscan=xckpsggjuxunihcn
+Test 7 : 16 failed
+string=yrfmwgmgwywmraqs
+qrscan=yrfmwgmgwyw}raqs
+Test 8 : 16 passed : cislguvvvjpdnjil
+Test 9 : 16 passed : grjwunynzpljdmmh
+Test 10 : 16 passed : jhcqbtgxvketckmy
+Test 1 : 17 failed
+string=usvzzstofacmzanuv
+qrscan=usvzzstofacmzanuf
+Test 2 : 17 passed : adzepgpubcsfirwon
+Test 3 : 17 failed
+string=sgvfcpjayewtxuszd
+qrscan=sgffcpjayewtxuszd
+Test 4 : 17 passed : njaqddpdmwwpgxbey
+Test 5 : 17 passed : aooowcogwlegkkpbt
+Test 6 : 17 passed : nvqxgkbwwowrtjjnf
+Test 7 : 17 passed : uyiezgdjatntvpnya
+Test 8 : 17 failed
+string=hvqagosbdlaztealh
+qrscan=hvqqgocbdlazdealh
+Test 9 : 17 failed
+string=xgyttvdqhfvorbdmu
+qrscan=None
+Test 10 : 17 failed
+string=nhjrxiwxsipqhdnfx
+qrscan=nhjrxiwxsi`qhdnfx
+Test 1 : 18 passed : rcwnsgnkjmossogxha
+Test 2 : 18 passed : jxmurcrsxymtvoyvcz
+Test 3 : 18 failed
+string=ualfyhkmhsgjkalhfl
+qrscan=ualfyhkmhsgzkalhfl
+Test 4 : 18 passed : ftyeidjjvmmqgldnnv
+Test 5 : 18 failed
+string=xvzndsjdwxblrapsif
+qrscan=xvzndsjdwxblbapsif
+Test 6 : 18 passed : klxhboeutftktialey
+Test 7 : 18 failed
+string=gptetlausuysqwpxeu
+qrscan=gptetlqusuycqwpxeu
+Test 8 : 18 passed : qvqcwlefjjqddhzwlu
+Test 9 : 18 passed : jnalxftyqgjxepktjc
+Test 10 : 18 failed
+string=rudidpwawvqwppivrs
+qrscan=rudidpwqwvqwppivrs
+Test 1 : 19 passed : awahjrokmbyizsmcpcq
+Test 2 : 19 passed : vphtjcfmrbtcphtubww
+Test 3 : 19 passed : vljyhlwueypikrszcdc
+Test 4 : 19 failed
+string=xltqrybelkrnhuuzlnt
+qrscan=xltqrybelkrnhuezlnd
+Test 5 : 19 passed : axoifdlsmzhmjeiqvuu
+Test 6 : 19 failed
+string=idjkdvueefdrsikkvpa
+qrscan=idjkdvueefdrcikkvpa
+Test 7 : 19 failed
+string=ofnjamduhqqltmvrmld
+qrscan=ofnjamduhqqldmvrmld
+Test 8 : 19 failed
+string=fmxxhivwvooneryksrm
+qrscan=fmxxhivwvoonebyksr}
+Test 9 : 19 failed
+string=udecsrdaiqjvuzrywht
+qrscan=udecsrdaiqjvuzryght
+Test 10 : 19 failed
+string=hhpswsfwncarjqwnpvh
+qrscan=None
+Test 1 : 20 failed
+string=dfciflbfnhwsudbnczsi
+qrscan=dfciflbfnhwsudbnczci
+Test 2 : 20 failed
+string=hgzsjldcytvqouxackda
+qrscan=None
+Test 3 : 20 failed
+string=xzuntgorffkxbqaomlnt
+qrscan=xzuntgorffkhbqaomlnt
+Test 4 : 20 passed : kftrzlhdkdlricrssags
+Test 5 : 20 failed
+string=pclmvyoivnvyaoaufpux
+qrscan=pclmvyoivnvyaoaefpux
+Test 6 : 20 passed : lmkvhvhixkfyyhrgkzlq
+Test 7 : 20 failed
+string=znkqhpwbqrjarksvcelc
+qrscan=znkqhpwbqbjarksvcelc
+Test 8 : 20 failed
+string=xxbmbtoejhiscnvndonp
+qrscan=None
+Test 9 : 20 passed : pdqowpykfzwikhbnhhbh
+Test 10 : 20 passed : cugijdfipnsuxzuhsgix
+Test 1 : 21 failed
+string=fetcxvisndsvjbzimlgfx
+qrscan=fetcxvisndsvjbzimlwfx
+Test 2 : 21 failed
+string=zfmivqdhmjwbxvnjunshd
+qrscan=zfmivqdhmjwbxfnju~shd
+Test 3 : 21 passed : xkmnfxnnbkfgjynbgseoo
+Test 4 : 21 failed
+string=rxqeurungqxqceeptsyln
+qrscan=rxqeuru~wqxqceeptsyl~
+Test 5 : 21 passed : anyipcualeomjayngjqev
+Test 6 : 21 failed
+string=qyswiofexppbahdzoenbb
+qrscan=qyswiofuxpprahdzoenbb
+Test 7 : 21 passed : fdkwksrzuquqidgxwnzpx
+Test 8 : 21 failed
+string=vomqezfmskrvswsdxyrdd
+qrscan=vomqezfmskrvswsdxyrdt
+Test 9 : 21 passed : natxnhyinadafojzsgwgq
+Test 10 : 21 failed
+string=tjpxmrjfymuyladobooez
+qrscan=tjpxmrjvymuylatobooez
+Test 1 : 22 failed
+string=vwhivykadbvtqukinionyx
+qrscan=None
+Test 2 : 22 failed
+string=rhvoqztuzsgvorunapmmep
+qrscan=None
+Test 3 : 22 passed : yparucvlyezrbxbidvjdfl
+Test 4 : 22 failed
+string=wtetdbrstovvfmrioxsyqp
+qrscan=None
+Test 5 : 22 failed
+string=rnevkuirpinmjxsiuadigs
+qrscan=rnevkuirpin}zxsiuadigs
+Test 6 : 22 passed : wlgnmyiqtcacmairazqnwo
+Test 7 : 22 failed
+string=mhdmfryocpmkhjizjyqdqp
+qrscan=None
+Test 8 : 22 failed
+string=gjprsitxjyxepctehfcjts
+qrscan=gjprsidxjyxepcdehfsjds
+Test 9 : 22 failed
+string=kyjackglqquafwdamsfywy
+qrscan=kyjackglqqeavwdamsfywy
+Test 10 : 22 passed : jhvouoisedtvjeofhcamyw
+Test 1 : 23 failed
+string=zfqkaakyrykrxfdnmslgxgp
+qrscan=None
+Test 2 : 23 failed
+string=qvknkgwybmwwafiewdjijxf
+qrscan=qvkn{gwybmwwafyewdjijxf
+Test 3 : 23 failed
+string=lvldnchfqbhlebwwvrsxsuw
+qrscan=lvldnchfqbhlebwwvrsxcuw
+Test 4 : 23 passed : febfdmhuqzlpflnylzxrzjf
+Test 5 : 23 failed
+string=pezujwuyvwslrtvzsvbpkho
+qrscan=pezujwuyfwslbtvzsvbpkxo
+Test 6 : 23 failed
+string=oktmpeyabqqmtqnwtrgfclw
+qrscan=oktmpeyabqqmtqnwtrgfc|w
+Test 7 : 23 failed
+string=vvfcmiftdmzthvqbsfxcfmr
+qrscan=vvvcmiftdmzthvqbsfxcfmb
+Test 8 : 23 failed
+string=mgsfipgacbfexbpctcynjmj
+qrscan=mgcfipgacbfexbpctcynjmj
+Test 9 : 23 failed
+string=cmadjttijmrdfjashqupkvl
+qrscan=cmadjttijmrdfjashqu`{vl
+Test 10 : 23 failed
+string=atuhlbaztutqrutberxykby
+qrscan=atuhlbaztutqrutrerxykby
+Test 1 : 24 failed
+string=laupcvfugxdbwnnrirgvyqgc
+qrscan=None
+Test 2 : 24 failed
+string=pupiccaogfmzklaxijbawkil
+qrscan=pupiccaogfmjklqhijbawkil
+Test 3 : 24 failed
+string=hsesxjqbnvbppwcddamrsvxf
+qrscan=hsesxjqbnvbppwctdamrsvxf
+Test 4 : 24 passed : yxmqxknhratpvgitsmbpzfeh
+Test 5 : 24 passed : eoyodovyecyvkfdmnfuwqtia
+Test 6 : 24 passed : mbekzkphndjxvfyzxqhunilc
+Test 7 : 24 failed
+string=kmunxlvesrgtivtczpfbrvcr
+qrscan=kmunxlvesrwtivtczpfbrvcb
+Test 8 : 24 passed : isegtizbuqajjieibeawflef
+Test 9 : 24 failed
+string=bxdlnrizgljztapqzipwqsek
+qrscan=bxdlnrizglzztapqzipwqsek
+Test 10 : 24 failed
+string=ceebusbszjisqedzqedxpezy
+qrscan=None
+Test 1 : 25 passed : ejozxdibbxfxxpyncrhobovxx
+Test 2 : 25 failed
+string=tpwbjcmripwfuqsqtnnceekxd
+qrscan=tpwbjc}ripwfuqsqtnncuekxd
+Test 3 : 25 failed
+string=ycpqjdnyefelwdihsulreyymw
+qrscan=ycpqjdnyefelgdihsulreyymw
+Test 4 : 25 failed
+string=wikdmvcaqzpkkgkmfvdfllroe
+qrscan=wikdmvcaqzpkkgkmfvdvllroe
+Test 5 : 25 failed
+string=kessxytgqzdclphhixfnbprqq
+qrscan=kessxytgqzdclphhixfnb`rqq
+Test 6 : 25 passed : jhxmydkzpbcukglusgatteiej
+Test 7 : 25 failed
+string=uxydtpylwjqxqefcuymcubriv
+qrscan=uxydtpy|wjqxqefceymcubriv
+Test 8 : 25 failed
+string=rgipmsbmuwglpptilrzbvptxs
+qrscan=rgipmsrmuwgl`ptilrjbvptxs
+Test 9 : 25 failed
+string=liphwcchmlxelmopnprxkrqsy
+qrscan=liphwcchmlxelmopn`rxkbqsy
+Test 10 : 25 passed : cqquywtzovfkxacrmykawwlwl
+Test 1 : 26 passed : bviueizkqtzfmfhowgbzgphvuu
+Test 2 : 26 failed
+string=mlbvarznhxibqjuytujzapxnbs
+qrscan=mlbvarznhxibqjuytujzapxnrs
+Test 3 : 26 failed
+string=ynvdktdryjjuuxvoqgwzckecxg
+qrscan=ynvdktdryjjuuxvoqgwzskecxg
+Test 4 : 26 passed : lwmahqomszdpdtxomacfsxtpdn
+Test 5 : 26 passed : puegzjikhmctavgevuqmwctory
+Test 6 : 26 passed : httlgfxanpcsmvxtomgyyyoxps
+Test 7 : 26 passed : nyultswfnaxxjwsttyusllwamf
+Test 8 : 26 failed
+string=bcshhmcfuqsuhedfsezcvkepwk
+qrscan=bcshhmcfuqsuhedfsezcvkepw{
+Test 9 : 26 failed
+string=crmmuxplaxlijfpxedqkpagwyz
+qrscan=crmmuxplaxlijfpxudqkpagwyz
+Test 10 : 26 failed
+string=gjlaieriwksavkfkskwxizfldh
+qrscan=gjlaieriwkcavkfkskwxizf|dh

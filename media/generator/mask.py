@@ -1,3 +1,5 @@
+from .errorcorrection import formatVersion
+
 #-------------------------MASKING SECTION----------------------------------
 
 # Masking patterns
@@ -20,6 +22,32 @@ def invertColorForMasking(data, c, m, y):
 
 
 
+def drawFormatStrip(data, qr, c, m, y):
+    start1 = (4, 12)
+    start2 = (12, 28)
+    for i in data:
+        if i == "1":
+            qr.putpixel(start1,(255*(m^y), 255*(c^y), 255*(c^m)))
+            qr.putpixel(start2,(255*(m^y), 255*(c^y), 255*(c^m)))
+        
+        if (start1 == (12, 11)):
+            start1 = (12, 9)
+        elif (start1[0] == 12):
+            start1 = (start1[0], start1[1]-1)
+        elif (start1 == (9, 12)):
+            start1 = (11, 12)
+        else:
+            start1 = (start1[0]+1, start1[1])
+
+        if (start2 == (12, 22)):
+            start2 = (21, 12)
+        elif (start2[1] == 12):
+            start2 = (start2[0]+1, start2[1])
+        else:
+            start2 = (start2[0], start2[1]-1)
+
+
+
 class Masker:
     def __init__(self, qr, base_frame_text):
         self.qr = qr
@@ -30,6 +58,8 @@ class Masker:
         self.m = "M" in color.upper()    
         self.y = "Y" in color.upper()
         self.qrmasked = self.qr.copy()
+        format = formatVersion("000")
+        drawFormatStrip(format, self.qrmasked, self.c, self.m, self.y)
         self.qr_mask = self.qrmasked.copy()
         for i in range(33):
             for j in range(33):
@@ -46,11 +76,13 @@ class Masker:
         self.m = "M" in color.upper()    
         self.y = "Y" in color.upper()
         self.qrmasked = self.qr.copy()
+        format = formatVersion("001")
+        drawFormatStrip(format, self.qrmasked, self.c, self.m, self.y)
         self.qr_mask = self.qrmasked.copy()
         for i in range(33):
             for j in range(33):
                 if (self.base_frame_text[j][2*i] == '-'):
-                    if ((i - 4) % 2 == 0):
+                    if ((j - 4) % 2 == 0):
                         self.qr_mask.putpixel((i,j),(0,0,0))
                         self.qrmasked.putpixel((i,j),invertColorForMasking(self.qr.getpixel((i, j)), self.c, self.m, self.y))
 
@@ -62,11 +94,13 @@ class Masker:
         self.m = "M" in color.upper()    
         self.y = "Y" in color.upper()
         self.qrmasked = self.qr.copy()
+        format = formatVersion("010")
+        drawFormatStrip(format, self.qrmasked, self.c, self.m, self.y)
         self.qr_mask = self.qrmasked.copy()
         for i in range(33):
             for j in range(33):
                 if (self.base_frame_text[j][2*i] == '-'):
-                    if ((j - 4) % 3 == 0):
+                    if ((i - 4) % 3 == 0):
                         self.qr_mask.putpixel((i,j),(0,0,0))
                         self.qrmasked.putpixel((i,j),invertColorForMasking(self.qr.getpixel((i, j)), self.c, self.m, self.y))
 
@@ -78,6 +112,8 @@ class Masker:
         self.m = "M" in color.upper()    
         self.y = "Y" in color.upper()
         self.qrmasked = self.qr.copy()
+        format = formatVersion("011")
+        drawFormatStrip(format, self.qrmasked, self.c, self.m, self.y)
         self.qr_mask = self.qrmasked.copy()
         for i in range(33):
             for j in range(33):
@@ -94,11 +130,13 @@ class Masker:
         self.m = "M" in color.upper()    
         self.y = "Y" in color.upper()
         self.qrmasked = self.qr.copy()
+        format = formatVersion("100")
+        drawFormatStrip(format, self.qrmasked, self.c, self.m, self.y)
         self.qr_mask = self.qrmasked.copy()
         for i in range(33):
             for j in range(33):
                 if (self.base_frame_text[j][2*i] == '-'):
-                    if (((int((i-4)/2))+(int((j-4)/3))) % 2 == 0):
+                    if (((int((j-4)/2))+(int((i-4)/3))) % 2 == 0):
                         self.qr_mask.putpixel((i,j),(0,0,0))
                         self.qrmasked.putpixel((i,j),invertColorForMasking(self.qr.getpixel((i, j)), self.c, self.m, self.y))
 
@@ -110,6 +148,8 @@ class Masker:
         self.m = "M" in color.upper()    
         self.y = "Y" in color.upper()
         self.qrmasked = self.qr.copy()
+        format = formatVersion("101")
+        drawFormatStrip(format, self.qrmasked, self.c, self.m, self.y)
         self.qr_mask = self.qrmasked.copy()
         for i in range(33):
             for j in range(33):
@@ -126,6 +166,8 @@ class Masker:
         self.m = "M" in color.upper()    
         self.y = "Y" in color.upper()
         self.qrmasked = self.qr.copy()
+        format = formatVersion("110")
+        drawFormatStrip(format, self.qrmasked, self.c, self.m, self.y)
         self.qr_mask = self.qrmasked.copy()
         for i in range(33):
             for j in range(33):
@@ -142,6 +184,8 @@ class Masker:
         self.m = "M" in color.upper()    
         self.y = "Y" in color.upper()
         self.qrmasked = self.qr.copy()
+        format = formatVersion("111")
+        drawFormatStrip(format, self.qrmasked, self.c, self.m, self.y)
         self.qr_mask = self.qrmasked.copy()
         for i in range(33):
             for j in range(33):
@@ -311,7 +355,7 @@ def mask(qr, color, base_frame_text):
         # i.show()
         penaltys.append(qrPenaltyCalculator.penalty(i[0]))
     best_mask = masks[penaltys.index(min(penaltys))]
-    print(color, penaltys, penaltys.index(min(penaltys)))
+    # print(color, penaltys, penaltys.index(min(penaltys)))
     # best_mask[1].show()
     return best_mask[0]
 

@@ -12,7 +12,7 @@ def process_qr(image_path, scale_factor):
         
         final_img = img.resize((new_width, new_height), resample=Image.Resampling.NEAREST)
         final_img.save(image_path)
-        final_img.show()
+        # final_img.show()
 
 
     except Exception as e:
@@ -37,11 +37,11 @@ for k in range(26):
         b = ""
         for j in range(k+1):
             b += chr(random.randint(1, 26)+96)
-        qr = chromaCodeGenerator(b*3)
-        process_qr("qr_final.png", 3)
-        if b == scan_qr("qr_final.png"):
+        chromaCodeGenerator(b*3).save(f"media/qr/qr_final_{i}:{j}.png")
+        process_qr(f"media/qr/qr_final_{i}:{j}.png", 3)
+        if b == scan_qr(f"media/qr/qr_final_{i}:{j}.png"):
             f.write(f"Test {i+1}:{j+1} passed : {b}\n")
         else:
-            f.write(f"\nTest {i+1}:{j+1} failed : {b} : {scan_qr("qr_final.png")}\n")
+            f.write(f"\nTest {i+1}:{j+1} failed : {b} : {scan_qr(f"media/qr/qr_final_{i}:{j}.png")}\n")
 f.close()
     

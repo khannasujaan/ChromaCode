@@ -22,7 +22,7 @@ def chromaCodeGenerator(encode_text):
     # qr_yel.show()
     qr_mixed = makeMergedQR(qr_cya, qr_mag, qr_yel, base_frame_text)
     # qr_mixed.show()
-    qr_mixed.save("qr_final.png")
+    # qr_mixed.save("qr_final.png")
     return qr_mixed
 
 if __name__ == "__main__":

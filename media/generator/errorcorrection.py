@@ -64,7 +64,7 @@ class ArrayTransform:
     def arrayXOR(self, mp, gp):
         for i in range(len(gp)):
             if ((self.g.antiLog(gp[i])^self.g.antiLog(mp[i])) == 0):
-                mp[i] = 0
+                mp[i] = -1
             else:
                 mp[i] = self.g.log((self.g.antiLog(gp[i])^self.g.antiLog(mp[i])))
 
@@ -132,9 +132,9 @@ def errorCorrectionBits(data):
     errorcorrection = ""
     EC_numbers = messagePolynomial(data)
     # print("Error correction: ", end="")
-    # for i in EC_numbers:
-    #     print(i, end=" ")
-    #     errorcorrection += intToBytes(i)
+    for i in EC_numbers:
+        # print(i, end=" ")
+        errorcorrection += intToBytes(i)
     # print()
     return (errorcorrection)
 

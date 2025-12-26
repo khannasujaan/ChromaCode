@@ -22,7 +22,7 @@ def goBottomRight(square):
 def nextSquare(initial_square, base_frame_text):
     x, y = initial_square
 
-    if ((x==11)&(y==13)):
+    if ((x==11) and (y==13)):
         final_square = (9, 13)
     # Right side of the vertical timing pattern
     elif (x > 10):

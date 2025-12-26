@@ -36,7 +36,7 @@ def subtractiveMix(c1, c2=(0,0,0), c3=(0,0,0)):
 def mergerOfThreeQR(qr_c, qr_m, qr_y, base_frame_text, qr):
     for i in range(33):
         for j in range(0, 65, 2):
-            if ((base_frame_text[i][j] == '-')|(base_frame_text[i][j] == '$')):
+            if ((base_frame_text[i][j] == '-') or (base_frame_text[i][j] == '$')):
                 c = qr_c.getpixel((int(j/2), i))
                 m = qr_m.getpixel((int(j/2), i))
                 y = qr_y.getpixel((int(j/2), i))

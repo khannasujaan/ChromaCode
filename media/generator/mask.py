@@ -16,7 +16,7 @@ from .errorcorrection import formatVersion
 
 def invertColorForMasking(data, c, m, y):
     r, g, b = data
-    if ((int(r/128)==1)&(int(g/128)==1)&(int(b/128)==1)):
+    if ((int(r/128)==1) and (int(g/128)==1) and (int(b/128)==1)):
         return (255*(m^y), 255*(c^y), 255*(c^m))
     return (255, 255, 255)
 
@@ -214,8 +214,8 @@ def getRowData(i, qr):
     data = ""
     for j in range(25):
         if ((int(qr.getpixel((j, i))[0]/128)==1)
-            &(int(qr.getpixel((j, i))[1]/128)==1)
-            &(int(qr.getpixel((j, i))[2]/128)==1)):
+            and (int(qr.getpixel((j, i))[1]/128)==1)
+            and (int(qr.getpixel((j, i))[2]/128)==1)):
             data += "0"
         else:
             data += "1"
@@ -225,8 +225,8 @@ def getColumnData(i, qr):
     data = ""
     for j in range(25):
         if ((int(qr.getpixel((i, j))[0]/128)==1)
-            &(int(qr.getpixel((i, j))[1]/128)==1)
-            &(int(qr.getpixel((i, j))[2]/128)==1)):
+            and (int(qr.getpixel((i, j))[1]/128)==1)
+            and (int(qr.getpixel((i, j))[2]/128)==1)):
             data += "0"
         else:
             data += "1"
@@ -281,8 +281,8 @@ class PenaltyCalculator:
         for i in range(24):
             for j in range(24):
                 if ((self.qr.getpixel((i, j)) == self.qr.getpixel((i+1, j)))
-                    &(self.qr.getpixel((i, j)) == self.qr.getpixel((i, j+1)))
-                    &(self.qr.getpixel((i, j)) == self.qr.getpixel((i+1, j+1)))):
+                    and (self.qr.getpixel((i, j)) == self.qr.getpixel((i, j+1)))
+                    and (self.qr.getpixel((i, j)) == self.qr.getpixel((i+1, j+1)))):
                     penalty += 3
         # print("Penalty 2:", penalty)
         return penalty
@@ -311,8 +311,8 @@ class PenaltyCalculator:
         for i in range(25):
             for j in range(25):
                 if ((int(self.qr.getpixel((i, j))[0]/128)==1)
-                    &(int(self.qr.getpixel((i, j))[1]/128)==1)
-                    &(int(self.qr.getpixel((i, j))[2]/128)==1)):
+                    and (int(self.qr.getpixel((i, j))[1]/128)==1)
+                    and (int(self.qr.getpixel((i, j))[2]/128)==1)):
                     white_squares += 1
         black_squares = 625 - white_squares
         percentage_of_black_squares = int((black_squares/625)*100)

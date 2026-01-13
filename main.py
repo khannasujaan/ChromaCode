@@ -1,6 +1,9 @@
+from PIL import Image
 from media.generator.mask import mask
 from media.generator.merge import makeMergedQR
 from media.generator.qrgen import makeQR
+from media.reader.readqr import getInfo, getQrs
+
 file_qr_base = open("media/helper/baseframe.txt", "r")
 #variable "base_frame_text" stores the text file "baseframe.txt"
 base_frame_text = file_qr_base.readlines()
@@ -22,8 +25,21 @@ def chromaCodeGenerator(encode_text):
     # qr_yel.show()
     qr_mixed = makeMergedQR(qr_cya, qr_mag, qr_yel, base_frame_text)
     # qr_mixed.show()
-    # qr_mixed.save("qr_final.png")
+    qr_mixed.save("media/qr/qr_final.png")
     return qr_mixed
 
+
+
+def chromaCodeReader(qr_mixed):
+    qr_cya, qr_mag, qr_yel = getQrs(qr_mixed)
+    data_cya = getInfo(qr_cya, base_frame_text)
+    data_mag = getInfo(qr_mag, base_frame_text)
+    data_yel = getInfo(qr_yel, base_frame_text)
+    data = data_cya + data_mag + data_yel
+    return data
+
+
+
 if __name__ == "__main__":
-    chromaCodeGenerator("fqfqfq").show()
+    qr = chromaCodeGenerator("https://github.com/khannasujaan")
+    print(chromaCodeReader(Image.open("media/qr/qr_final.png")))

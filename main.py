@@ -45,7 +45,7 @@ if __name__ == "__main__":
     0. Exit
     1. Generate ChromaCode for a given string
     2. Scan a ChromaCode'''
-    print("ChromaCode is a type of QR code which has colours to store thrice the amount of data than an ordinary QR code of same size.\n(Note: Maximum 76 charecters can be stored in a ChromaCode.)")
+    print("ChromaCode is a type of QR code which has colours to store thrice the amount of data than an ordinary QR code of same size.\n(Note: Maximum 78 charecters can be stored in a ChromaCode.)")
     while True:
         print(menu_message)
         ch = input()
